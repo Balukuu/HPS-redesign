@@ -1,0 +1,7 @@
+# Secrets and private form data: never commit
+.env
+hps-private/
+# Original photos: they can hold children's names and location data
+Images/
+# Local tools
+.claude/

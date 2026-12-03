@@ -1,0 +1,93 @@
+[
+    {
+        "slug": "inter-primary-swimming-gala",
+        "title": "Second runner-up at the Inter-Primary Swimming Gala",
+        "date": "",
+        "category": "Sports",
+        "image": "/assets/img/gala-trophies-283.webp",
+        "imageAlt": "Pupils holding trophies after the inter-primary swimming gala",
+        "summary": "Our swimmers came home with trophies and finished as second runner-up.",
+        "body": [
+            "Hill Preparatory School finished as second runner-up in the Inter-Primary Swimming Gala.",
+            "Swimming is one of our co-curricular activities, alongside basketball, football, volleyball, hockey, gymnastics, and music, dance and drama."
+        ]
+    },
+    {
+        "slug": "u10-basketball-championship",
+        "title": "Our U-10 team at the Basketball Championship",
+        "date": "",
+        "category": "Sports",
+        "image": "/assets/img/u10-championship-206.webp",
+        "imageAlt": "The under-10 basketball team cheering and lifting a trophy",
+        "summary": "The under-10 team lifted the trophy together.",
+        "body": [
+            "Our under-10 basketball team celebrated with a trophy at the U-10 Basketball Championship.",
+            "Basketball is one of the sports children can enjoy at Hill Prep."
+        ]
+    },
+    {
+        "slug": "dyslexia-awareness-day",
+        "title": "2nd Dyslexia Awareness Day",
+        "date": "",
+        "category": "Inclusion",
+        "image": "",
+        "imageAlt": "",
+        "summary": "The second Dyslexia Awareness Day put the spotlight on how children learn to read.",
+        "body": [
+            "Hill Preparatory School shared news of the 2nd Dyslexia Awareness Day.",
+            "Dyslexia affects how a person reads and spells. It is one of the learning differences our school supports, and we choose to focus on developing each child’s abilities."
+        ]
+    },
+    {
+        "slug": "eye-screening-health-camp",
+        "title": "Health Camp for Eye Screening",
+        "date": "",
+        "category": "School life",
+        "image": "",
+        "imageAlt": "",
+        "summary": "A health camp gave time to checking children’s eyesight.",
+        "body": [
+            "The school took part in a health camp for eye screening.",
+            "Seeing clearly helps a child to read, to follow a lesson and to play."
+        ]
+    },
+    {
+        "slug": "cultural-day-festival",
+        "title": "Cultural Day Festival",
+        "date": "",
+        "category": "Events",
+        "image": "/assets/img/cultural-dance-480.webp",
+        "imageAlt": "Young children in red and white costumes performing a cultural dance on stage",
+        "summary": "A day to celebrate culture at Hill Prep.",
+        "body": [
+            "The Cultural Day Festival celebrated culture at Hill Preparatory School.",
+            "Cultural dance is part of our music, dance and drama. The photo shows pupils performing a cultural dance."
+        ]
+    },
+    {
+        "slug": "visit-to-watoto-home-bulenga",
+        "title": "Visit to Watoto Home in Bulenga",
+        "date": "",
+        "category": "School life",
+        "image": "",
+        "imageAlt": "",
+        "summary": "Hill Prep visited the Watoto Home in Bulenga.",
+        "body": [
+            "Hill Preparatory School visited the Watoto Home in Bulenga.",
+            "Outreach is one of the school’s programmes."
+        ]
+    },
+    {
+        "slug": "special-needs-parent-induction",
+        "title": "Special Needs Parent Induction Meeting",
+        "date": "",
+        "category": "Inclusion",
+        "image": "",
+        "imageAlt": "",
+        "summary": "An induction meeting for parents of children with special needs.",
+        "body": [
+            "The school held an induction meeting for parents of children with special needs.",
+            "If your child has special needs and you would like to talk to us, you are welcome to book a visit."
+        ]
+    }
+]

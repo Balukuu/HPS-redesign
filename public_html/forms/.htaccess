@@ -1,0 +1,5 @@
+# Only send.php may be requested in this folder.
+Require all denied
+<Files "send.php">
+  Require all granted
+</Files>
