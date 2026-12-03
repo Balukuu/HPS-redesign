@@ -36,7 +36,7 @@ RewriteRule ^contact-us/?$ /contact/ [R=301,L]
   # frame-src is for the Google map, which loads only after a visitor taps "Show map".
   Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 
-  # Photos, fonts and the versioned stylesheet (main.v1.css) are kept for a year.
+  # Photos, fonts and the versioned stylesheet (main.v2.css) are kept for a year.
   <FilesMatch "\.(webp|jpg|jpeg|png|svg|ico|woff2|css)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>

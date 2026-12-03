@@ -28,7 +28,7 @@ Tested on 3 December 2026 on a local PHP 8.4 server in headless Chrome, with a l
 | All 6 forms with valid data | Done: accepted, emailed and logged |
 | Empty or invalid data | Done: stopped, with a focused list of errors |
 | Wrong file type, over 5 MB, more than 3 files | Done in the browser. The server also refused a PHP file renamed `.pdf`. |
-| Forced mail failure | Done on the contact form (all six share the same code): no success message, answers kept, phone and WhatsApp shown |
+| Forced mail failure | Done on the contact form (all six share the same code): no success message, answers kept, phone and WhatsApp shown. Failed sends do not use up the hourly limit, up to 20 (tested). They do leave gaps in the reference numbers, on purpose. |
 | Confirmation email, right inbox, CSV log | Done. Topic routing was tested for therapy. |
 | Honeypot, speed check, token, rate limit | Done: all refused as designed |
 | Details of a child's needs stay out of the log | Done |
@@ -56,6 +56,7 @@ Contrast, calculated from the hex values (needs 4.5, or 3 for field borders):
 | White on crest blue `#17479D` | 8.7 |
 | Red words on white / on pale blue | 6.0 / 5.2 |
 | Body text on pale blue | 14.5 |
+| Home headline and crest-blue button text on pale blue | 9.9 / 7.4 |
 | Help text on white | 8.1 |
 | Yellow on navy | 14.9 |
 | Field border on white | 4.2 |
@@ -63,6 +64,8 @@ Contrast, calculated from the hex values (needs 4.5, or 3 for field borders):
 White on the crest's own red (`#ED1C24`) is only 4.4, so buttons use a slightly darker red.
 
 ## Performance (local, not a Lighthouse score)
+
+Measured before the Home hero was redesigned. The photo files are the same, but measure again after upload.
 
 | Measure | Result | Budget |
 |---|---|---|
@@ -88,6 +91,7 @@ A website gets Apple's principles and foundations, not its native app convention
 - **Thesis:** every child belongs in the same picture. **Signature:** the brochure's thick-ringed circles, which become the pathway diagram with one gold dot.
 - **Applied:** `accessibility.md` › Mobility (control size and spacing), `color.md` › Inclusive color, `buttons.md` › Style, `entering-data.md` › Best practices, `materials.md` › Liquid Glass (blur only on the sticky header), `motion.md` › Best practices, `inclusion.md` › Accessibility.
 - **Trade-off:** `typography.md` › Conveying hierarchy advises few typefaces. The brief asks for three, so Barlow Condensed appears only on the hero label, the marquee and date tiles.
+- **Home hero (redesigned):** one ring holds the children, with no shading or text over them. The headline's full stop is the pathways' gold dot. The dot settles once on load, and stays still with reduced motion or Easy read. Checked at 320, 375, 900, 1024, 1366, 1440 and 1920 px, and with Easy read at 375 and 1440: no sideways scrolling.
 
 ## Where the build differs from the brief
 

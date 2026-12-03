@@ -10,7 +10,7 @@ Images/        the school's original photos: do not upload
 
 ## Before launch
 
-Work through section 1 of `docs/questions-for-school.md`: photo consent, altered-looking campus photos, the security certificate, inboxes, and the two legal pages. Search the HTML for `[TO CONFIRM` to find every open item.
+Work through section 1 of `docs/questions-for-school.md`: photo consent, altered-looking campus photos, the security certificate, inboxes, and the two legal pages. Search **every file** in `public_html/` for `TO CONFIRM` to find every open item. Some are in the scripts (`site-config.js`, `forms.js`, `news.js`), not the HTML.
 
 ## Deploy to BlacTec Cloud
 
@@ -38,7 +38,7 @@ php -S localhost:8000 -t public_html
 
 Until `.env` is filled in, forms tell visitors the message was not sent and offer phone and WhatsApp.
 
-`RATE_LIMIT` is 5 messages an hour per internet address. Many phones in Uganda share one address, so raise it if real parents are refused.
+`RATE_LIMIT` is 5 messages an hour per internet address. Many phones in Uganda share one address, so raise it if real parents are refused. Messages that fail because of our email service do not count, up to 20 an hour.
 
 Uploaded reports and CVs stay in `hps-private/uploads/`. Delete them on the schedule the school sets. Nothing deletes them automatically.
 
@@ -53,7 +53,7 @@ Edit `assets/js/site-config.js`. Every page follows. Then update the plain copie
 ## Change the header, footer or styles
 
 - The header and footer are identical on every page, between `<!-- HEADER START -->` / `<!-- HEADER END -->` and `<!-- FOOTER START -->` / `<!-- FOOTER END -->`. Replace the block on every page.
-- For styles, save `assets/css/main.v1.css` under a new name (`main.v2.css`) and replace `main.v1.css` in every page. Browsers keep the old name for a year.
+- For styles, save `assets/css/main.v2.css` under a new name (`main.v3.css`) and replace `main.v2.css` in every page. Browsers keep the old name for a year.
 - The part between `CRITICAL START` and `CRITICAL END` is also inlined in each page for speed. The full stylesheet wins, so a page still looks right if the inline copy is older. Update it when you can, to avoid a flicker.
 
 ## News, events, gallery and the parent list

@@ -52,7 +52,7 @@ Anything marked **[TO CONFIRM]** on the website (yellow, dashed) is listed here.
 No dates were available, so every story shows "[TO CONFIRM: date]". Please give the date, two or three facts and a photo for:
 
 - Inter-Primary Swimming Gala
-- U-10 Basketball Championship. The brochure names it but not the result, so we do not say "champions".
+- U-10 Basketball Championship. The brochure names it but not the result, so we do not say "champions" or that the team won the trophy in the photo. Did they win it?
 - 2nd Dyslexia Awareness Day
 - Health Camp for Eye Screening
 - Cultural Day Festival

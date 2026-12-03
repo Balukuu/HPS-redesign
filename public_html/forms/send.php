@@ -258,12 +258,15 @@ $allowed = locked_json(storage() . '/rate.json', function (array &$seen) use ($w
         if (!$seen[$k]) unset($seen[$k]);
     }
     if (count($seen[$who] ?? []) >= (int) env('RATE_LIMIT', '5')) return false;
+    if (count($seen["$who-failed"] ?? []) >= 20) return false;
     $seen[$who][] = $now;
     return true;
 });
 if (!$allowed) reply(429, ['ok' => false, 'message' => 'Several messages have come from your connection in the last hour. Please call or WhatsApp us instead.']);
 
-/* ---------- Reference number ---------- */
+/* ---------- Reference number ----------
+   A failed email leaves a gap in the numbers. That is deliberate: the mail server may have accepted the
+   message before the connection dropped, and reusing its number could give two children the same one. */
 $reference = '';
 if ($type === 'apply') {
     $year = date('Y');
@@ -323,6 +326,14 @@ try {
 } catch (Throwable $x) {
     foreach ($stored as $path) @unlink($path);
     error_log('HPS form mail error: ' . $x->getMessage());
+    try { // our fault, so it does not use up the sender's hourly messages (up to 20 failures)
+        locked_json(storage() . '/rate.json', function (array &$seen) use ($who): void {
+            array_pop($seen[$who]);
+            $seen["$who-failed"][] = time();
+        });
+    } catch (Throwable $y) {
+        error_log('HPS rate limit error: ' . $y->getMessage());
+    }
     reply(502, ['ok' => false, 'message' => 'Your message was not sent because our email service did not respond.']);
 }
 
